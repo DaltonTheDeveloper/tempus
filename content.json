@@ -1,0 +1,19 @@
+{
+  "name": "Tempus",
+  "tagline": "Your neighborhood favorite.",
+  "about": "Welcome to Tempus. We're proud to serve St. Louis.",
+  "services": [],
+  "phone": "",
+  "address": "",
+  "city": "St. Louis",
+  "state": "MO",
+  "zip": "",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#6945c5",
+    "accent": "#e359a7"
+  },
+  "recommended_domain": "tempussite.us",
+  "template": "bold"
+}
